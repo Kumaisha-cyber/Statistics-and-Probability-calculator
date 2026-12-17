@@ -1,5 +1,10 @@
 # Statistics and Probability Calculator
 
+## Live Website
+
+[Open Statistics and Probability Calculator](https://kumaisha-cyber-statistics-and-probability-calculator-app-edrohq.streamlit.app/)
+
+
 A user-friendly web application developed using **Python, Streamlit and Matplotlib**. It helps students calculate descriptive statistics and solve basic probability, permutation and combination problems.
 
 ## Main Modules
